@@ -1,8 +1,8 @@
 Welcome to the Innovative-Skyline wiki!
 
-'Innovative Skyline' is a group of students working together to design and develop a website for Steve James (Project owner). Our project is postgraduate tracker, a website which is basically links post grad student to their supervisors. The website helps supervisors track the meetings and tasks they give to students and allows sharing of resources.
+'Innovative Skyline' is a group of students working together to design and develop a website for Steve James (Project owner). Our project is postgraduate tracker, a website which links post grad student to their supervisors. The website helps supervisors and students track the meetings and tasks given to students and allows sharing of resources.
 
-The website is more front-end than back end. Which means we need to perfect a friendly user interface since most activities are more front-end. However, we will present the same level preference to all tiers because they all need to work properly for the website to function.  We will be taking inspiration from www.trello.com which is a task management website that most supervisors currently use.
+The website is more front-end than back end. Which means we need to perfect a friendly user interface since most activities are more front-end. However, we will present the same level preference to all tiers because they all need to work properly for the website to function.  We will be taking inspiration from www.trello.com which is a task management website that most supervisors and students currently use.
 
 This application will follow a 3-tier architecture pattern as illustrated below:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Overview_of_a_three-tier_application_vectorVersion.svg/400px-Overview_of_a_three-tier_application_vectorVersion.svg.png)
