@@ -8,9 +8,8 @@ This application will follow a 3-tier architecture pattern as illustrated below:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Overview_of_a_three-tier_application_vectorVersion.svg/400px-Overview_of_a_three-tier_application_vectorVersion.svg.png)
 
 Further details of the chosen architecture:
-We will be using Chrome as a web browser to view the Presentation tier as our chosen platform is also a Google product (flutter.io), the data tier will be handled by Firebase and the logic tier is being developed using flutter.io and android studio. 
+We will be using Chrome as a web browser to view the Presentation tier as our chosen platform is also a Google product (flutter.io), the data tier will be handled by Firebase and the logic tier is being developed using flutter.io and android studio. The use and integration of various software’s in this project will ensure maximum efficiency.
 
-We are going to use and integrate a variety of software’s to develop the project to ensure maximum efficiency. The software includes the use of flutter and firebase.
 Details on software:
 
 ---
