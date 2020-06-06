@@ -5,7 +5,7 @@ Welcome to the Innovative-Skyline wiki!
 The website is more front-end than back end. Which means we need to perfect a friendly user interface since most activities are more front-end. However, we will present the same level preference to all tiers because they all need to work properly for the website to function.  We will be taking inspiration from www.trello.com which is a task management website that most supervisors and students currently use.
 
 This application will follow a MVC architecture pattern as illustrated below:
-<img width="308" alt="The-MVC-architecture" src="https://user-images.githubusercontent.com/60687549/83936355-3d78a700-a7c3-11ea-98d2-7e0524a8c27d.png">
+https://github.com/Motaung08/Innovative-Skyline/issues/13#issue-632209369
 
 Where the example of the MVC architecture used is the 3 tier as illustrated below:
 ![MVC](https://user-images.githubusercontent.com/60687549/83939957-31034700-a7e1-11ea-9bc8-059c0f44d4eb.jpg)
