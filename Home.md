@@ -5,7 +5,8 @@ Welcome to the Innovative-Skyline wiki!
 The website is more front-end than back end. Which means we need to perfect a friendly user interface since most activities are more front-end. However, we will present the same level preference to all tiers because they all need to work properly for the website to function.  We will be taking inspiration from www.trello.com which is a task management website that most supervisors and students currently use.
 
 This application will follow a 3-tier architecture pattern as illustrated below:
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Overview_of_a_three-tier_application_vectorVersion.svg/400px-Overview_of_a_three-tier_application_vectorVersion.svg.png)
+<img width="308" alt="The-MVC-architecture" src="https://user-images.githubusercontent.com/60687549/83936355-3d78a700-a7c3-11ea-98d2-7e0524a8c27d.png">
+
 
 Further details of the chosen architecture:
 We will be using Chrome as a web browser to view the Presentation tier as our chosen platform is also a Google product (flutter.io), the data tier will be handled by Firebase and the logic tier is being developed using flutter.io and android studio. The use and integration of various software’s in this project will ensure maximum efficiency.
