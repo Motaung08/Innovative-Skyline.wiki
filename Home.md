@@ -10,6 +10,7 @@ This application will follow a MVC architecture pattern as illustrated below:
 
 Where the example of the MVC architecture used is the 3 tier as illustrated below:
 
+![3tier](https://user-images.githubusercontent.com/60687549/83940185-fbf7f400-a7e2-11ea-9159-fab75cc48dce.png)
 
 
 Further details of the chosen architecture:
