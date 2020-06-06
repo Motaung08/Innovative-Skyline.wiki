@@ -8,7 +8,8 @@ This application will follow a MVC architecture pattern as illustrated below:
 <img width="308" alt="The-MVC-architecture" src="https://user-images.githubusercontent.com/60687549/83936355-3d78a700-a7c3-11ea-98d2-7e0524a8c27d.png">
 
 Where the example of the MVC architecture used is the 3 tier as illustrated below:
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Overview_of_a_three-tier_application_vectorVersion.svg/400px-Overview_of_a_three-tier_application_vectorVersion.svg.png)
+![MVC](https://user-images.githubusercontent.com/60687549/83939957-31034700-a7e1-11ea-9bc8-059c0f44d4eb.jpg)
+
 
 Further details of the chosen architecture:
 We will be using Chrome as a web browser to view the Presentation tier as our chosen platform is also a Google product (flutter.io), the data tier will be handled by Firebase and the logic tier is being developed using flutter.io and android studio. The use and integration of various software’s in this project will ensure maximum efficiency.
